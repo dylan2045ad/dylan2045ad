@@ -38,7 +38,6 @@ Available on [Barnes &amp; Noble](https://www.barnesandnoble.com/s/dylan%20vaugh
 
 ## Socials
 
-- [Reddit](https://www.reddit.com/user/dylan2045ad/)
 - [Instagram](https://www.instagram.com/dylan2045ad)
 - [Threads](https://www.threads.com/@dylan2045ad)
 
