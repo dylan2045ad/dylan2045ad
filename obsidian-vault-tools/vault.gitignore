@@ -1,0 +1,16 @@
+# Copy into your vault as .gitignore
+# Per-device UI state: changes constantly, causes sync conflicts
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/cache
+.obsidian/plugins/*/data.json.bak
+# Local-only folders
+.trash/
+.vault_tidy/
+_vault_health.md
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
