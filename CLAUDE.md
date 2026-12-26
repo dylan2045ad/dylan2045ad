@@ -9,5 +9,6 @@ This repo is **public**. It holds the GitHub profile page (`README.md`) and `obs
 5. Look for an existing schedule before adding a new one.
 6. Aim for the result asked for. Choose the steps yourself.
 7. After a wrong call, say which source would have prevented it.
+8. Run the `dylan-2045-visuals` skill whenever you make or schedule a post.
 
 Spending, publishing outside this repo, outreach and store changes always need the owner's yes.
